@@ -8,12 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
+{% assign url = "https://raw.githubusercontent.com/" | append: site.repository | append: "/google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
 
@@ -21,7 +16,7 @@ Hi, I am a Ph.D. student at Tongji University and Shanghai Innovation Institute,
 
 Currently, I'm supervised by Prof. [Hongyang Li](https://scholar.google.com/citations?user=Hfrih1EAAAAJ&hl=zh-CN) and [Yanjun Huang](https://scholar.google.com/citations?user=r_XUM78AAAAJ&hl=zh-CN). 
 
-My research interest includes Autonomous Driving and Reinforcement learning.(<a href='https://scholar.google.com/citations?user=35xHlDUAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
+My research interest includes Autonomous Driving and Reinforcement learning.(<a href='https://scholar.google.com/citations?user=35xHlDUAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations&cacheSeconds=300" alt="Google Scholar citations"></a>).
 
 I currently lead the **nuPlan / MTGS Track** of the [AlpaSim E2E Closed-Loop Challenge 2026](https://huggingface.co/spaces/nvidia/AlpasimE2EClosedLoopChallenge2026).
 
