@@ -11,8 +11,7 @@ permissions:
 
 jobs:
   build:
-    # Scholar returns HTTP 403 from the current Ubuntu runner network.
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
     - uses: actions/checkout@v7
