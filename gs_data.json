@@ -1,8 +1,8 @@
 {
   "scholar_id": "35xHlDUAAAAJ",
   "name": "Caojun Wang",
-  "citedby": 337,
-  "citedby5y": 335,
+  "citedby": 333,
+  "citedby5y": 331,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 5,
@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 234,
+      "num_citations": 232,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -18,7 +18,7 @@
     },
     "35xHlDUAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "35xHlDUAAAAJ:UeHWp8X0CEIC",
-      "num_citations": 42,
+      "num_citations": 40,
       "bib": {
         "title": "Reinforced refinement with self-aware expansion for end-to-end autonomous driving",
         "pub_year": "2026"
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2026-12-09T07:58:46.957621+00:00"
+  "updated": "2026-12-10T08:03:15.292917+00:00"
 }
