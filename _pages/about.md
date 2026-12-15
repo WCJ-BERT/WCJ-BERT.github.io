@@ -22,6 +22,7 @@ I currently lead the **nuPlan / MTGS Track** of the [AlpaSim E2E Closed-Loop Cha
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 We’ve open-sourced the [Anchor 1 deployment code](https://github.com/ArchonRobotics/anchor) and released the [model weights](https://huggingface.co/ArchonRobotics/anchor).
 - *2026.10*: &nbsp;🎉 Introducing [Anchor 1](https://www.archon.tech/research/anchor1), our humanoid controller for precise and stable whole-body manipulation. [Paper](https://arxiv.org/abs/2611.00193).
 - *2026.09*: &nbsp;🎉 Leading the **nuPlan / MTGS Track** of the [AlpaSim E2E Closed-Loop Challenge 2026](https://huggingface.co/spaces/nvidia/AlpasimE2EClosedLoopChallenge2026).
 - *2026.04*: &nbsp;🎉🎉 [WorldEngine](https://github.com/OpenDriveLab/WorldEngine) is open-sourced! The missing infrastructure for Physical AI post-training in Autonomous Driving.
@@ -37,7 +38,10 @@ I currently lead the **nuPlan / MTGS Track** of the [AlpaSim E2E Closed-Loop Cha
 [Anchor 1: Precise and Stable Humanoid Control for Whole-Body Manipulation](https://arxiv.org/abs/2611.00193) \\
 Archon Robotics \\
 **Core contributor** \\
-<a href="https://arxiv.org/abs/2611.00193"><img src="https://img.shields.io/badge/arXiv-2611.00193-b31b1b.svg" alt="arXiv paper"></a> &nbsp; <a href="https://www.archon.tech/research/anchor1"><img src="https://img.shields.io/badge/Page-Anchor_1-blue" alt="Anchor 1 project page"></a>
+<a href="https://arxiv.org/abs/2611.00193"><img src="https://img.shields.io/badge/arXiv-2611.00193-b31b1b.svg" alt="arXiv paper"></a> &nbsp;
+<a href="https://github.com/ArchonRobotics/anchor"><img src="https://img.shields.io/badge/GitHub-Anchor_1-black?logo=github" alt="Anchor 1 deployment code on GitHub"></a> &nbsp;
+<a href="https://huggingface.co/ArchonRobotics/anchor"><img src="https://img.shields.io/badge/Hugging_Face-Weights-FFD21E?logo=huggingface" alt="Anchor 1 model weights on Hugging Face"></a> &nbsp;
+<a href="https://www.archon.tech/research/anchor1"><img src="https://img.shields.io/badge/Page-Anchor_1-blue" alt="Anchor 1 project page"></a>
 </div>
 </div>
 
