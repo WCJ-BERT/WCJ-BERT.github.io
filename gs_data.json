@@ -1,8 +1,8 @@
 {
   "scholar_id": "35xHlDUAAAAJ",
   "name": "Caojun Wang",
-  "citedby": 348,
-  "citedby5y": 346,
+  "citedby": 349,
+  "citedby5y": 347,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 5,
@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 240,
+      "num_citations": 241,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2026-12-15T08:02:26.399820+00:00"
+  "updated": "2026-12-16T08:05:14.109358+00:00"
 }
