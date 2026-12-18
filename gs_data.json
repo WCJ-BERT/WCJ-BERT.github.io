@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 241,
+      "num_citations": 240,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -18,7 +18,7 @@
     },
     "35xHlDUAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "35xHlDUAAAAJ:UeHWp8X0CEIC",
-      "num_citations": 43,
+      "num_citations": 44,
       "bib": {
         "title": "Reinforced refinement with self-aware expansion for end-to-end autonomous driving",
         "pub_year": "2026"
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2026-12-17T08:05:50.260522+00:00"
+  "updated": "2026-12-18T08:01:39.900505+00:00"
 }
