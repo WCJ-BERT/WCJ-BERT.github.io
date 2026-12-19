@@ -1,8 +1,8 @@
 {
   "scholar_id": "35xHlDUAAAAJ",
   "name": "Caojun Wang",
-  "citedby": 349,
-  "citedby5y": 347,
+  "citedby": 357,
+  "citedby5y": 355,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 5,
@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 240,
+      "num_citations": 245,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -24,19 +24,19 @@
         "pub_year": "2026"
       }
     },
+    "35xHlDUAAAAJ:zYLM7Y9cAGgC": {
+      "author_pub_id": "35xHlDUAAAAJ:zYLM7Y9cAGgC",
+      "num_citations": 21,
+      "bib": {
+        "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+        "pub_year": "2026"
+      }
+    },
     "35xHlDUAAAAJ:IjCSPb-OGe4C": {
       "author_pub_id": "35xHlDUAAAAJ:IjCSPb-OGe4C",
       "num_citations": 20,
       "bib": {
-        "title": "PlannerRFT: Reinforcing diffusion planners through closed-loop and sample-efficient fine-tuning",
-        "pub_year": "2026"
-      }
-    },
-    "35xHlDUAAAAJ:zYLM7Y9cAGgC": {
-      "author_pub_id": "35xHlDUAAAAJ:zYLM7Y9cAGgC",
-      "num_citations": 19,
-      "bib": {
-        "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
+        "title": "Plannerrft: Reinforcing diffusion planners through closed-loop and sample-efficient fine-tuning",
         "pub_year": "2026"
       }
     },
@@ -58,7 +58,7 @@
     },
     "35xHlDUAAAAJ:Y0pCki6q_DkC": {
       "author_pub_id": "35xHlDUAAAAJ:Y0pCki6q_DkC",
-      "num_citations": 3,
+      "num_citations": 4,
       "bib": {
         "title": "SimVTA: Simulation-grounded video-trajectory alignment for driving world action models",
         "pub_year": "2026"
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2026-12-18T08:01:39.900505+00:00"
+  "updated": "2026-12-19T08:05:01.298054+00:00"
 }
