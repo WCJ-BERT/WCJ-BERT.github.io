@@ -1,8 +1,8 @@
 {
   "scholar_id": "35xHlDUAAAAJ",
   "name": "Caojun Wang",
-  "citedby": 367,
-  "citedby5y": 365,
+  "citedby": 379,
+  "citedby5y": 377,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 5,
@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 252,
+      "num_citations": 261,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -18,7 +18,7 @@
     },
     "35xHlDUAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "35xHlDUAAAAJ:UeHWp8X0CEIC",
-      "num_citations": 44,
+      "num_citations": 45,
       "bib": {
         "title": "Reinforced refinement with self-aware expansion for end-to-end autonomous driving",
         "pub_year": "2026"
@@ -26,7 +26,7 @@
     },
     "35xHlDUAAAAJ:zYLM7Y9cAGgC": {
       "author_pub_id": "35xHlDUAAAAJ:zYLM7Y9cAGgC",
-      "num_citations": 22,
+      "num_citations": 23,
       "bib": {
         "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
         "pub_year": "2026"
@@ -66,7 +66,7 @@
     },
     "35xHlDUAAAAJ:W7OEmFMy1HYC": {
       "author_pub_id": "35xHlDUAAAAJ:W7OEmFMy1HYC",
-      "num_citations": 2,
+      "num_citations": 3,
       "bib": {
         "title": "Anchor 1: Precise and stable humanoid control for whole-body manipulation",
         "pub_year": "2026"
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2026-12-24T07:59:20.842077+00:00"
+  "updated": "2026-12-25T08:02:09.494435+00:00"
 }
