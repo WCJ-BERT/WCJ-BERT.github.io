@@ -1,8 +1,8 @@
 {
   "scholar_id": "35xHlDUAAAAJ",
   "name": "Caojun Wang",
-  "citedby": 379,
-  "citedby5y": 377,
+  "citedby": 383,
+  "citedby5y": 381,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 5,
@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 261,
+      "num_citations": 262,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -18,7 +18,7 @@
     },
     "35xHlDUAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "35xHlDUAAAAJ:UeHWp8X0CEIC",
-      "num_citations": 45,
+      "num_citations": 46,
       "bib": {
         "title": "Reinforced refinement with self-aware expansion for end-to-end autonomous driving",
         "pub_year": "2026"
@@ -26,7 +26,7 @@
     },
     "35xHlDUAAAAJ:zYLM7Y9cAGgC": {
       "author_pub_id": "35xHlDUAAAAJ:zYLM7Y9cAGgC",
-      "num_citations": 23,
+      "num_citations": 24,
       "bib": {
         "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
         "pub_year": "2026"
@@ -56,19 +56,19 @@
         "pub_year": "2025"
       }
     },
+    "35xHlDUAAAAJ:W7OEmFMy1HYC": {
+      "author_pub_id": "35xHlDUAAAAJ:W7OEmFMy1HYC",
+      "num_citations": 4,
+      "bib": {
+        "title": "Anchor 1: Precise and stable humanoid control for whole-body manipulation",
+        "pub_year": "2026"
+      }
+    },
     "35xHlDUAAAAJ:Y0pCki6q_DkC": {
       "author_pub_id": "35xHlDUAAAAJ:Y0pCki6q_DkC",
       "num_citations": 4,
       "bib": {
         "title": "SimVTA: Simulation-grounded video-trajectory alignment for driving world action models",
-        "pub_year": "2026"
-      }
-    },
-    "35xHlDUAAAAJ:W7OEmFMy1HYC": {
-      "author_pub_id": "35xHlDUAAAAJ:W7OEmFMy1HYC",
-      "num_citations": 3,
-      "bib": {
-        "title": "Anchor 1: Precise and stable humanoid control for whole-body manipulation",
         "pub_year": "2026"
       }
     },
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2026-12-25T08:02:09.494435+00:00"
+  "updated": "2026-12-26T08:03:57.028754+00:00"
 }
