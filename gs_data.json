@@ -1,8 +1,8 @@
 {
   "scholar_id": "35xHlDUAAAAJ",
   "name": "Caojun Wang",
-  "citedby": 383,
-  "citedby5y": 381,
+  "citedby": 387,
+  "citedby5y": 385,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 5,
@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 262,
+      "num_citations": 263,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -26,7 +26,7 @@
     },
     "35xHlDUAAAAJ:zYLM7Y9cAGgC": {
       "author_pub_id": "35xHlDUAAAAJ:zYLM7Y9cAGgC",
-      "num_citations": 24,
+      "num_citations": 26,
       "bib": {
         "title": "World Engine: Towards the Era of Post-Training for Autonomous Driving",
         "pub_year": "2026"
@@ -34,7 +34,7 @@
     },
     "35xHlDUAAAAJ:IjCSPb-OGe4C": {
       "author_pub_id": "35xHlDUAAAAJ:IjCSPb-OGe4C",
-      "num_citations": 21,
+      "num_citations": 22,
       "bib": {
         "title": "PlannerRFT: Reinforcing diffusion planners through closed-loop and sample-efficient fine-tuning",
         "pub_year": "2026"
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2026-12-26T08:03:57.028754+00:00"
+  "updated": "2026-12-27T07:59:16.645632+00:00"
 }
