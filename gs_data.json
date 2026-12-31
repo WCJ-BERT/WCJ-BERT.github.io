@@ -1,8 +1,8 @@
 {
   "scholar_id": "35xHlDUAAAAJ",
   "name": "Caojun Wang",
-  "citedby": 399,
-  "citedby5y": 397,
+  "citedby": 402,
+  "citedby5y": 400,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 6,
@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 270,
+      "num_citations": 271,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -40,19 +40,19 @@
         "pub_year": "2026"
       }
     },
+    "35xHlDUAAAAJ:9yKSN-GCB0IC": {
+      "author_pub_id": "35xHlDUAAAAJ:9yKSN-GCB0IC",
+      "num_citations": 12,
+      "bib": {
+        "title": "Quantitative representation of autonomous driving scenario difficulty based on adversarial policy search",
+        "pub_year": "2025"
+      }
+    },
     "35xHlDUAAAAJ:Tyk-4Ss8FVUC": {
       "author_pub_id": "35xHlDUAAAAJ:Tyk-4Ss8FVUC",
       "num_citations": 11,
       "bib": {
         "title": "Alpasim: A modular, lightweight, and data-driven research simulator for autonomous driving",
-        "pub_year": "2025"
-      }
-    },
-    "35xHlDUAAAAJ:9yKSN-GCB0IC": {
-      "author_pub_id": "35xHlDUAAAAJ:9yKSN-GCB0IC",
-      "num_citations": 10,
-      "bib": {
-        "title": "Quantitative representation of autonomous driving scenario difficulty based on adversarial policy search",
         "pub_year": "2025"
       }
     },
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2026-12-30T07:58:12.546067+00:00"
+  "updated": "2026-12-31T08:05:03.847209+00:00"
 }
