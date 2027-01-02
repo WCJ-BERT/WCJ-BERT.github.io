@@ -1,8 +1,8 @@
 {
   "scholar_id": "35xHlDUAAAAJ",
   "name": "Caojun Wang",
-  "citedby": 402,
-  "citedby5y": 400,
+  "citedby": 413,
+  "citedby5y": 411,
   "hindex": 6,
   "hindex5y": 6,
   "i10index": 6,
@@ -10,7 +10,7 @@
   "publications": {
     "35xHlDUAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "35xHlDUAAAAJ:qjMakFHDy7sC",
-      "num_citations": 271,
+      "num_citations": 279,
       "bib": {
         "title": "Pseudo-simulation for autonomous driving",
         "pub_year": "2025"
@@ -18,7 +18,7 @@
     },
     "35xHlDUAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "35xHlDUAAAAJ:UeHWp8X0CEIC",
-      "num_citations": 46,
+      "num_citations": 47,
       "bib": {
         "title": "Reinforced refinement with self-aware expansion for end-to-end autonomous driving",
         "pub_year": "2026"
@@ -58,7 +58,7 @@
     },
     "35xHlDUAAAAJ:W7OEmFMy1HYC": {
       "author_pub_id": "35xHlDUAAAAJ:W7OEmFMy1HYC",
-      "num_citations": 5,
+      "num_citations": 6,
       "bib": {
         "title": "Anchor 1: Precise and stable humanoid control for whole-body manipulation",
         "pub_year": "2026"
@@ -66,7 +66,7 @@
     },
     "35xHlDUAAAAJ:Y0pCki6q_DkC": {
       "author_pub_id": "35xHlDUAAAAJ:Y0pCki6q_DkC",
-      "num_citations": 4,
+      "num_citations": 5,
       "bib": {
         "title": "SimVTA: Simulation-grounded video-trajectory alignment for driving world action models",
         "pub_year": "2026"
@@ -105,5 +105,5 @@
       }
     }
   },
-  "updated": "2027-01-01T08:03:58.507517+00:00"
+  "updated": "2027-01-02T07:57:08.547022+00:00"
 }
